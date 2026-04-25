@@ -1,0 +1,101 @@
+---
+title: FuturMix AI Gateway
+description: Learn how to integrate FuturMix AI Gateway with Jan for unified access to 22+ AI models.
+keywords:
+  [
+    FuturMix,
+    FuturMix AI Gateway,
+    Jan,
+    Jan AI,
+    ChatGPT alternative,
+    conversational AI,
+    large language model,
+    integration,
+    AI Gateway,
+    API integration,
+    OpenAI compatible,
+    Claude,
+    Gemini,
+    GPT-4
+  ]
+---
+
+import { Callout, Steps } from 'nextra/components'
+
+# FuturMix AI Gateway
+
+## How to Integrate FuturMix with Jan
+
+This guide provides step-by-step instructions on integrating FuturMix AI Gateway with Jan, enabling users to access 22+ AI models including Claude, GPT-4, Gemini, and more through a single OpenAI-compatible API.
+
+[FuturMix](https://futurmix.ai) is a unified AI Gateway that provides access to multiple AI providers with 99.99% SLA, typically 20-30% cheaper than alternative gateways.
+
+Before proceeding, ensure you have the following:
+- Access to the Jan application
+- FuturMix API key
+
+## Integration Steps
+
+<Steps>
+
+### Step 1: Configure FuturMix API Key
+1. Sign up at [FuturMix](https://futurmix.ai) and obtain your API key from the dashboard.
+2. Copy your **FuturMix API Key**.
+3. In the Jan app, navigate to **Gear Icon (⚙️)** > **OpenAI** section under Model Providers.
+4. Configure the following settings:
+   - **API Key**: Insert your FuturMix API Key
+   - **API Base URL**: `https://futurmix.ai/v1`
+
+<Callout type='info'>
+  FuturMix uses an OpenAI-compatible API endpoint, so you configure it through Jan's OpenAI provider settings.
+</Callout>
+
+### Step 2: Select Your Model
+
+FuturMix provides access to multiple model families:
+
+- **Anthropic**: Claude 3.5 Sonnet, Claude 3.5 Haiku, Claude 3 Opus, Claude 3 Sonnet, Claude 3 Haiku
+- **OpenAI**: GPT-4, GPT-4 Turbo, GPT-4o, GPT-4o-mini, GPT-3.5 Turbo, o1-preview, o1-mini
+- **Google**: Gemini 1.5 Pro, Gemini 1.5 Flash, Gemini 1.0 Pro
+- **And more**: DeepSeek, Llama 3, Mistral, and other leading models
+
+1. In the Jan app model selector, you can specify any model available on FuturMix.
+2. For example, to use Claude 3.5 Sonnet, select `claude-3-5-sonnet-20241022`.
+
+### Step 3: Start Chatting
+
+1. Select your preferred model from the dropdown.
+2. Adjust model parameters as needed (temperature, max tokens, etc.).
+3. Start your conversation with the selected model.
+
+</Steps>
+
+## Available Models
+
+FuturMix supports 22+ models across multiple providers. Some popular options include:
+
+- `claude-3-5-sonnet-20241022` - Latest Claude 3.5 Sonnet
+- `gpt-4o` - GPT-4 Omni
+- `gemini-1.5-pro` - Google's Gemini 1.5 Pro
+- `gpt-4-turbo` - GPT-4 Turbo
+- `claude-3-opus-20240229` - Claude 3 Opus
+
+For a complete list of available models and their pricing, visit the [FuturMix documentation](https://futurmix.ai/docs).
+
+## Benefits of Using FuturMix with Jan
+
+- **Unified Access**: Access 22+ AI models through a single API key
+- **High Reliability**: 99.99% SLA with automatic failover
+- **Cost-Effective**: Typically 20-30% cheaper than alternative gateways
+- **OpenAI Compatible**: Seamless integration with existing OpenAI-compatible tools
+- **Easy Switching**: Change models without changing your API integration
+
+## Troubleshooting
+
+If you encounter any issues during the integration process or while using FuturMix with Jan, consider the following troubleshooting steps:
+
+- Double-check your API key and ensure it's correctly entered.
+- Verify the API Base URL is set to `https://futurmix.ai/v1` (without trailing slash).
+- Ensure you're using a valid model identifier from the FuturMix model list.
+- Check for error messages or logs that may provide insight into the issue.
+- Visit [FuturMix Support](https://futurmix.ai/support) or contact support@futurmix.ai for assistance.

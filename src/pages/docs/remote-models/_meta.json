@@ -14,6 +14,7 @@
     "href": "/docs/remote-models/mistralai"
   },
   "openrouter": { "title": "OpenRouter", "href": "/docs/remote-models/openrouter" },
+  "futurmix": { "title": "FuturMix AI Gateway", "href": "/docs/remote-models/futurmix" },
   "generic-openai": { "title": "Any OpenAI Compatible API", "href": "/docs/remote-models/generic-openai", "display": "hidden"},
   "martian": {
     "title": "Martian API",
